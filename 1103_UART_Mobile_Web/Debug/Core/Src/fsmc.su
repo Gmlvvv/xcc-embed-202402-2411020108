@@ -1,0 +1,5 @@
+../Core/Src/fsmc.c:32:6:MX_FSMC_Init	64	static
+../Core/Src/fsmc.c:134:13:HAL_FSMC_MspInit	32	static
+../Core/Src/fsmc.c:215:6:HAL_SRAM_MspInit	16	static
+../Core/Src/fsmc.c:227:13:HAL_FSMC_MspDeInit	8	static
+../Core/Src/fsmc.c:279:6:HAL_SRAM_MspDeInit	16	static
